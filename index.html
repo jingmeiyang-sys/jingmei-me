@@ -421,6 +421,7 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
 .matrix td .dot.deep { background: transparent; border: 2px solid var(--accent); width: 10px; height: 10px; box-sizing: border-box; }
 .matrix td .dot.part { background: transparent; border: 1.5px solid var(--ink-faint); width: 10px; height: 10px; box-sizing: border-box; }
 .matrix caption { display: none; }
+.m-tag { font-size: 12px; font-weight: 500; color: var(--ink-faint); border: 1px solid var(--pane-line); border-radius: 999px; padding: 1px 8px; white-space: nowrap; vertical-align: 1px; margin-left: 6px; }
 .matrix-legend { margin-top: 12px; font-size: 13px; color: var(--ink-dim); line-height: 2; }
 .matrix-legend .lg-item { display: inline-flex; align-items: center; gap: 6px; margin-right: 18px; white-space: nowrap; }
 .matrix-legend .lg-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
@@ -518,13 +519,10 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
   .case { padding: 24px 0; }
   .contact-cols { grid-template-columns: 1fr; gap: 12px; }
   .contact-col { padding: 18px 16px; border: 1px solid var(--pane-line); border-radius: 14px; background: var(--pane); }
-  .matrix-wrap { display: none; }
-  .matrix-cards { display: grid; gap: 12px; margin-top: 18px; }
-  .m-card { padding: 18px 16px; border: 1px solid var(--pane-line); border-radius: 14px; background: var(--pane); }
-  .m-card h4 { font-size: 15.5px; font-weight: 700; color: var(--ink); }
-  .m-card ul { list-style: none; margin-top: 10px; }
-  .m-card li { display: flex; align-items: center; gap: 8px; color: var(--ink-dim); font-size: 14px; padding: 4px 0; }
-  .m-card .dot { flex: none; }
+  .matrix-wrap { padding: 2px; -webkit-overflow-scrolling: touch; }
+  table.matrix { min-width: 640px; font-size: 13px; }
+  .matrix th, .matrix td { padding: 10px 10px; }
+  .matrix thead th { font-size: 12.5px; }
   .case-sub { font-size: 15px; }
   .philo-grid { grid-template-columns: 1fr; gap: 12px; }
   #explore .philo-grid { grid-template-columns: 1fr; }
@@ -649,7 +647,7 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
   <p class="headline">自动驾驶产品经理</p>
   <div class="lead">
     <p><strong>让复杂技术成为可落地、可量产的产品。</strong></p>
-    <p>专注复杂智能系统的产品规划、需求决策与量产落地。拥有 6 年智能驾驶领域产品经验，参与并主导过从产品定义、系统方案到量产交付的完整过程。并用 AI Coding 独立构建、维护两个产业研究工具。</p>
+    <p>专注复杂智能系统的产品规划、需求决策与量产落地。拥有 6 年智能驾驶领域产品经验，参与并主导过从产品定义、系统方案到量产交付的完整过程，做过 VLA 产品规划、芯片平台规划与产品评测体系建设。并用 AI Coding 独立构建、维护两个产业研究工具。</p>
   </div>
   <div class="cover-chips">
     <span class="chip">复杂智能系统产品规划</span>
@@ -661,7 +659,7 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
   <div class="hero-wins pane reveal">
     <div class="hw-label">代表成果</div>
     <ul>
-      <li><strong>主导长城 VLA 产品规划与需求决策</strong>，产品已 SOP 量产。</li>
+      <li><strong>主导长城 VLA 产品规划与需求决策</strong>，产品已 SOP 量产，语音交互控车累计使用超万次。</li>
       <li><strong>行泊一体产品方案制定</strong>：双地图深度融合的 NOA 车位到车位方案，开发方案已锁定，开发推进中。</li>
       <li><strong>主导高速 NOA 0→1 量产</strong>，上线首月软件 License 收入达千万级。</li>
     </ul>
@@ -737,7 +735,7 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
       <div class="tl-item pane reveal">
         <time datetime="2023-10">2023.10 – 2023.12</time>
         <h3>阿里巴巴 · 经营分析平台产品设计</h3>
-        <p>为拓展商业化产品经验做的短期探索：主导经营分析平台重构与业务经营分析体系搭建。</p>
+        <p>主导经营分析平台重构与业务经营分析体系搭建，支持业务数据分析与管理决策。</p>
       </div>
       <div class="tl-item pane reveal">
         <time datetime="2021-09">2021.9 – 2023.10</time>
@@ -874,7 +872,7 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
     <div class="philo-grid">
       <a class="philo pane reveal" href="#philosophy">
         <div class="philo-num">01</div>
-        <h3>技术范式决定产品形态</h3>
+        <h3>技术范式变化，推动产品形态升级</h3>
         <p>用户需求不变，解法随技术范式升级。范式切换时，率先把新能力转化成新的产品形态。</p>
       </a>
       <a class="philo pane reveal" href="#philosophy">
@@ -953,13 +951,13 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
         <h3>长城汽车 · VLA 方案主线产品与行泊一体产品负责人</h3>
         <div class="lesson">阶段定位：新技术范式下的产品定义与系统级产品规划——从用户需求出发，将新技术能力落地为用户可感知的价值，再以量化评测让体验可度量。</div>
         <p>Thor 高算力平台产品规划：0→1 完成 VLA 方案产品定位、场景定义（ODD）与交互方案设计——语音交互控车、复杂场景理解，将 VLA 从技术能力转化为用户可感知的产品价值，已实现 SOP 量产。</p>
-        <p>J6M 中算力平台产品线规划：与高算力平台形成功能梯度，推动集团辅助驾驶功能整合（<a href="#case2">案例 2</a>），平台产品已 SOP 量产。</p>
+        <p>J6M 中算力平台产品线规划：负责平台整体产品规划，定义产品边界、功能范围与性能指标，建立与高算力平台的功能梯度，支撑不同价位车型的产品布局；在中算力资源约束下推动端到端技术方案适配，平衡算力、成本与体验（<a href="#case2">案例 2</a>），平台产品已 SOP 量产。</p>
         <p>行泊一体产品规划及落地：一次导航，一次激活，全程贯通的 NOA 功能（<a href="#case3">案例 1</a>，开发推进中）。</p>
         <p>产品评测体系：搭建实车主客观评测体系，将体验转化为可度量、可归因、可迭代的指标。</p>
         <div class="ch-label">代表成果</div>
         <ul class="ch-results">
-          <li><strong>VLA 主线产品</strong>：完成产品定义与需求决策，项目已 SOP 量产。</li>
-          <li><strong>J6M 中算力平台</strong>：参与产品线规划，平台产品已 SOP 量产。</li>
+          <li><strong>VLA 主线产品</strong>：完成产品定义与需求决策，项目已 SOP 量产，语音交互控车累计使用超万次。</li>
+          <li><strong>J6M 中算力平台</strong>：负责产品线整体规划，平台产品已 SOP 量产。</li>
           <li><strong>行泊一体</strong>：完成产品方案定义，开发推进中。</li>
         </ul>
       </article>
@@ -972,7 +970,9 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
         </div>
         <h3>商汤科技 · 城区端到端产品定义与芯片平台规划</h3>
         <div class="lesson"><p>阶段定位：端到端技术方案的产品化与平台规划。</p><p>新技术0→1落地需要具备MVP思维，再通过数据驱动扩展功能边界</p><p>产品规划的核心是在算力与成本约束下重定义体验边界</p></div>
-        <p>ToB市场竞争格局分析与产品规划：ToB/ToC端需求拆解，推进城区复杂场景功能落地，形成有效方法论，支撑研发迭代。</p>
+        <p>城区端到端产品设计：研究端到端技术路线与市场趋势，拆解城区复杂场景，明确功能边界、性能指标与落地节奏；输出 PRD，协同算法、测试团队推进方案落地。</p>
+        <p>地平线 J6 系列芯片产品规划：研究主流芯片与传感器方案，跟踪竞品能力与市场动态，建立量化产品评价体系；完成基于 J6M/E 芯片的产品规划，明确传感器配置、功能矩阵、性能边界与成本约束，形成中算力平台解决方案。</p>
+        <p>SD-map 辅助驾驶产品设计：负责基于 SD-map 的辅助驾驶产品方案，结合成本与体验要求推动模型方案落地。</p>
         <div class="ch-label">阶段积累</div>
         <ul class="ch-results">
           <li>形成从技术能力分析、产品边界定义到 MVP 落地的产品化思路。</li>
@@ -983,10 +983,10 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
         <div class="chapter-head">
           <span class="ring-dot" title="商业化"></span>
           <time datetime="2023-10">2023.10 – 2023.12</time>
-          <span class="tag">第三章 · 商业化产品短期探索</span>
+          <span class="tag">第三章 · 经营分析平台产品设计</span>
         </div>
         <h3>阿里巴巴 · 经营分析平台产品设计</h3>
-        <div class="lesson">为拓展商业化产品经验做的短期探索。</div>
+        <div class="lesson">阶段定位：经营分析平台的产品设计与经营分析体系搭建。</div>
         <p>主导经营分析平台重构，完成生态业务经营管理平台产品设计，搭建业务经营分析体系。</p>
       </article>
 
@@ -1121,7 +1121,7 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
       <div class="case-block">
         <h4>产品决策与推进</h4>
         <ul>
-          <li><strong>售前</strong>：驻场讲解产品与技术方案，以可核查的过程证据回应量产经验质疑，推动定点签约。</li>
+          <li><strong>售前</strong>：驻场讲解产品与技术方案，以可核查的过程证据回应量产经验质疑，为项目定点提供产品与技术方案支持。</li>
           <li><strong>产品</strong>：定义行泊分时切换场景与"毫秒级无感"体验指标。</li>
           <li><strong>交付</strong>：将传感器变更对节奏与体验指标的影响纳入项目管理，按 MVP → 性能迭代 → 泛化测试推进。</li>
           <li><strong>上市</strong>：与市场团队共创「Powered by Apollo」传播点。</li>
@@ -1261,7 +1261,9 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
       <div class="case-block">
         <h4>产品决策与推进</h4>
         <ul>
-          <li><strong>链路打通</strong>：推进地图POI 属性释放；智驾VLM 识别与推理能力；开放道路与内部园区衔接方案制定</li>
+          <li><strong>为什么不能简单拼接</strong>：渲染层合一解决不了规划层隔离——两张地图各有归属、互不可用，还有重叠与断点，状态机拼接只是把两个功能接在一起。决策是打通车机地图与记忆地图的规划链路，按一个完整任务重新组织。</li>
+          <li><strong>有图、无图分开定义</strong>：有停车场地图时直达车位；无图时基于终点位置与 POI 属性推理停车意图——推动地图 POI 属性释放，用 VLM 识别园区/地库入口；园区外单一坐标难以推断真实意图，不承诺直达车位。</li>
+          <li><strong>场景策略分区</strong>：园区/地库低速、障碍物密集，漫游策略与开放道路分开制定，每类异常定义对应的降级与接管策略。</li>
         </ul>
       </div>
       <div class="case-block">
@@ -1302,7 +1304,7 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
     <div class="philo-grid">
       <div class="philo pane">
         <div class="philo-num">01</div>
-        <h3>技术范式决定产品形态</h3>
+        <h3>技术范式变化，推动产品形态升级</h3>
         <p>用户需求不变，解法随技术范式升级：一段式端到端衍生出漫游辅助，VLA 技术带来语音交互控车及复杂场景推理，推进行泊一体落地。范式切换时，产品经理要率先把新能力转化成新的产品形态。</p>
         <a class="philo-src" href="#case2">实践案例：VLA技术产品落地、行泊一体落地</a>
       </div>
@@ -1360,65 +1362,14 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-si
           </tr>
         </thead>
         <tbody>
-          <tr><th scope="row">基础 ADAS（ACC/LCC）</th><td><span class="dot"></span></td><td></td><td><span class="dot"></span></td><td></td><td></td><td></td></tr>
-          <tr><th scope="row">高速 NOA</th><td><span class="dot"></span></td><td></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td></td></tr>
-          <tr><th scope="row">行泊一体（中低算力分时复用）</th><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td></td></tr>
-          <tr><th scope="row">无图城市 NOA</th><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td></td><td></td></tr>
+          <tr><th scope="row">基础 ADAS（ACC/LCC）</th><td><span class="dot deep"></span></td><td></td><td><span class="dot deep"></span></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">高速 NOA</th><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot deep"></span></td><td></td></tr>
+          <tr><th scope="row">行泊一体（中低算力分时复用）</th><td><span class="dot"></span></td><td><span class="dot"></span></td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">无图城市 NOA</th><td><span class="dot"></span></td><td><span class="dot deep"></span></td><td><span class="dot deep"></span></td><td><span class="dot deep"></span></td><td></td><td></td></tr>
           <tr><th scope="row">全场景 NOA（VLA 方案）</th><td><span class="dot"></span></td><td></td><td><span class="dot"></span></td><td></td><td></td><td><span class="dot"></span></td></tr>
-          <tr><th scope="row">智驾 Agent</th><td><span class="dot"></span></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">智驾 Agent <span class="m-tag">产品定义/探索</span></th><td><span class="dot"></span></td><td></td><td></td><td></td><td></td><td></td></tr>
         </tbody>
       </table>
-    </div>
-    <div class="matrix-cards">
-      <div class="m-card">
-        <h4>基础 ADAS（ACC/LCC）</h4>
-        <ul>
-          <li><span class="dot"></span>产品定义</li>
-          <li><span class="dot"></span>量产</li>
-        </ul>
-      </div>
-      <div class="m-card">
-        <h4>高速 NOA</h4>
-        <ul>
-          <li><span class="dot"></span>产品定义</li>
-          <li><span class="dot"></span>量产</li>
-          <li><span class="dot"></span>OTA 迭代</li>
-          <li><span class="dot"></span>上市推广（GTM）</li>
-        </ul>
-      </div>
-      <div class="m-card">
-        <h4>行泊一体（中低算力分时复用）</h4>
-        <ul>
-          <li><span class="dot"></span>产品定义</li>
-          <li><span class="dot"></span>售前支持</li>
-          <li><span class="dot"></span>量产</li>
-          <li><span class="dot"></span>OTA 迭代</li>
-          <li><span class="dot"></span>上市推广（GTM）</li>
-        </ul>
-      </div>
-      <div class="m-card">
-        <h4>无图城市 NOA</h4>
-        <ul>
-          <li><span class="dot"></span>产品定义</li>
-          <li><span class="dot"></span>售前支持</li>
-          <li><span class="dot"></span>量产</li>
-          <li><span class="dot"></span>OTA 迭代</li>
-        </ul>
-      </div>
-      <div class="m-card">
-        <h4>全场景 NOA（VLA 方案）</h4>
-        <ul>
-          <li><span class="dot"></span>产品定义</li>
-          <li><span class="dot"></span>量产</li>
-          <li><span class="dot"></span>平台与标准规划</li>
-        </ul>
-      </div>
-      <div class="m-card">
-        <h4>智驾 Agent</h4>
-        <ul>
-          <li><span class="dot"></span>产品定义</li>
-        </ul>
-      </div>
     </div>
     <p class="matrix-legend"><span class="lg-item"><span class="lg-dot"></span>主导</span><span class="lg-item"><span class="lg-dot deep"></span>深度参与</span><span class="lg-item"><span class="lg-dot part"></span>参与</span><span class="lg-item">空白 = 未覆盖</span></p>
     <a class="next" href="#contact">
